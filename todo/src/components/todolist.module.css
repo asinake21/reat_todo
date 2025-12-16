@@ -1,0 +1,8 @@
+.todolist {
+  background-color: #0c88ed;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 20px;
+  max-width: 400px;
+  margin: 20px auto;
+}

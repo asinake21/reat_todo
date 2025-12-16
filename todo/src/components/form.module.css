@@ -1,0 +1,133 @@
+.todoform{
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  width: 500px;
+  margin: 0 auto;
+  margin-top: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 100px; /* stays visible under the sticky header */
+  z-index: 150;
+}
+.layoutRow{
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 40px auto 0;
+  padding: 0 40px;
+}
+.centerPanel{
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.sidePanel{
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: sticky;
+  top: 120px; /* keep image in view while scrolling */
+  align-self: flex-start;
+}
+.sideImage{
+  max-width: 100%;
+  max-height: 260px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(15,23,42,0.35);
+  object-fit: cover;
+}
+.modernInput{
+  width: 100%;
+  display: block;
+  border:none;
+  color: black;
+  font-size: 18px;
+
+}
+.modernInput:focus{
+  outline:none;
+}
+.modernButton{
+  display: inline-block;
+  border: none;
+  border-radius: 4px;
+  background-color: gold;
+  padding: 12px;
+  color: white;
+  cursor: pointer;
+
+}
+.inputContainer{
+    display: flex;
+}
+.todoList{
+  margin-top: 50px;
+  background: linear-gradient(135deg, #60a5fa, #34d399);
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.25);
+  margin: 0 auto;
+  width: 520px; 
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.todoItem {
+  width: 500px;
+  color: #0f172a;
+  font-size: 20px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between; /* Text left, button right */
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #ddd; /* line separator instead of hr */
+}
+
+.todoItems {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.todoItemText {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.deleteButton {
+  background: linear-gradient(135deg, #f97316, #facc15);
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.deleteButton:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.todoItemTextCompleted {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.todoFooter {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  align-items: center;
+  font-weight: bold;
+  font-size: 28px;
+  color: #000;
+  background-color: gold;
+  padding: 16px 24px;
+}
